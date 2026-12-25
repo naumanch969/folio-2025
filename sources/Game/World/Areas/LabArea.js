@@ -454,7 +454,7 @@ export class LabArea extends Area
         // Get resource and load
         this.images.getResourceAndLoad = (key) =>
         {
-            const path = `lab/images/${key}`
+            const path = `lab/thumbs/${key}`
             
             // Try to retrieve resource
             let resource = this.images.resources.get(key)
@@ -841,7 +841,7 @@ export class LabArea extends Area
                         const loader = this.game.resourcesLoader.getImageLoader(project.imageMini)
 
                         loader.load(
-                            `lab/images/${project.imageMini}`,
+                            `lab/thumbs/${project.imageMini}`,
                             (loadedTexture) =>
                             {
                                 const alpha = uniform(0)

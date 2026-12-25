@@ -468,7 +468,7 @@ export class ProjectsArea extends Area
         // Get resource and load
         this.images.getResourceAndLoad = (key) =>
         {
-            const path = `projects/images/${key}`
+            const path = `projects/thumbs/${key}`
             
             // Try to retrieve resource
             let resource = this.images.resources.get(key)

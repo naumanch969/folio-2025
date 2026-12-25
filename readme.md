@@ -8,7 +8,7 @@ Built on [folio-2025](https://github.com/brunosimon/folio-2025) by [Bruno Simon]
 
 - Projects, lab, career and links: `sources/data/`
 - Name and social objects in the scene: `sources/Game/World/Areas/portfolioModel.js`
-- Board images: `scripts/boards.js` crops screenshots into `static/projects/images` and `static/lab/images`
+- Board images: `scripts/boards.js` resizes the portfolio covers into `static/projects/thumbs` and `static/lab/thumbs`
 - Page text: `sources/index.html`
 
 The site is built for the `/play` base path (`vite.config.js`).
