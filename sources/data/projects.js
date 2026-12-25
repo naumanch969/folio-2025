@@ -18,6 +18,14 @@ export default [
         images: [ 'brinn.webp' ]
     },
     {
+        title: 'MUNCircuit',
+        titleSmall: [ 'MUN', 'Circuit' ],
+        url: caseStudy('products/munbook'),
+        attributes: { role: 'Founder', at: 'Opstin', with: [ 'Next.js', 'tRPC' ] },
+        distinctions: [],
+        images: [ 'muncircuit.webp' ]
+    },
+    {
         title: 'QanoonMate',
         titleSmall: [ 'Qanoon', 'Mate' ],
         url: caseStudy('products/qanoonmate'),

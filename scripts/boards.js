@@ -6,7 +6,7 @@ import fs from 'node:fs'
 const source = process.argv[2]
 
 const boards = {
-    projects: { autocaption: 'autocaption', brinn: 'brinn', qanoonmate: 'qanoonmate', trainityhub: 'trainityhub', doctorguide: 'doctorguide', evaluate: 'evaluate', kaffy: 'kaffy', nimun: 'nimun', tedxnust: 'tedxnust', oteogo: 'oteogo' },
+    projects: { autocaption: 'autocaption', brinn: 'brinn', muncircuit: 'munbook', qanoonmate: 'qanoonmate', trainityhub: 'trainityhub', doctorguide: 'doctorguide', evaluate: 'evaluate', kaffy: 'kaffy', nimun: 'nimun', tedxnust: 'tedxnust', oteogo: 'oteogo' },
     lab: { fableframe: 'fableframe', syncboard: 'syncboard', codegem: 'codegem', swiftcart: 'swiftcart', interx: 'interx', musif: 'musif', potato: 'potato-disease-detection', memolink: 'memolink' },
 }
 
