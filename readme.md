@@ -1,4 +1,17 @@
-# Folio 2025
+# Nauman's World
+
+The 3D version of [naumanchaudhry.me](https://www.naumanchaudhry.me), served at [naumanchaudhry.me/play](https://www.naumanchaudhry.me/play).
+
+Built on [folio-2025](https://github.com/brunosimon/folio-2025) by [Bruno Simon](https://bruno-simon.com), used under the MIT license (see `license.md`). The world, the code and the car are Bruno's work. This copy changes the content: name, projects, lab, career, links and text. The Blender sources and WAV masters stay in the original repository.
+
+## Where the content lives
+
+- Projects, lab, career and links: `sources/data/`
+- Name and social objects in the scene: `sources/Game/World/Areas/portfolioModel.js`
+- Board images: `scripts/boards.js` crops screenshots into `static/projects/images` and `static/lab/images`
+- Page text: `sources/index.html`
+
+The site is built for the `/play` base path (`vite.config.js`).
 
 ![image info](./static/social/share-image.png)
 

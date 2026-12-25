@@ -52,6 +52,11 @@ export class ResourcesLoader
         return loader
     }
 
+    getImageLoader(path)
+    {
+        return this.getLoader(path.endsWith('.ktx') ? 'textureKtx' : 'texture')
+    }
+
     load(_files, _progressCallback = null)
     {
         return new Promise((resolve, reject) =>

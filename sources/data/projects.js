@@ -1,162 +1,84 @@
+import { caseStudy } from './links.js'
+
 export default [
     {
-        title: 'Three.js Journey',
-        titleSmall: [ 'Three.js', 'Journey' ],
-        url: 'https://threejs-journey.com',
-        attributes:
-        {
-            role: [ 'developer', 'formater' ],
-            with: [ 'Hervé Studio', 'Bonhomme Paris' ]
-        },
-        distinctions: [ 'fwa' ], // 'awwwards', 'fwa', 'cssda'
-        images:
-        [
-            'threejs-journey-1.ktx',
-            'threejs-journey-2.ktx',
-            'threejs-journey-3.ktx',
-            'threejs-journey-4.ktx',
-            'threejs-journey-5.ktx',
-        ]
-    },
-    // {
-    //     title: 'Chartogne Taillet',
-    //     titleSmall: [ 'Chartogne', 'Taillet' ],
-    //     url: 'https://chartogne-taillet.com',
-    //     attributes:
-    //     {
-    //         at: 'Immersive Garden',
-    //         role: 'WebGL developer',
-    //         with: 'Rémi Tran'
-    //     },
-    //     distinctions: [ 'awwwards', 'cssda', 'fwa' ], // 'awwwards', 'fwa', 'cssda'
-    //     images:
-    //     [
-    //         'chartogne-taillet-1.ktx',
-    //         'chartogne-taillet-2.ktx',
-    //         'chartogne-taillet-3.ktx',
-    //     ]
-    // },
-    {
-        title: 'Bonhomme | 10 ans',
-        titleSmall: [ 'Bonhomme', '10 ans' ],
-        url: 'https://anniversary.bonhommeparis.com',
-        attributes:
-        {
-            role: 'WebGL developer',
-            with: 'Bonhomme Paris'
-        },
-        distinctions: [ 'awwwards', 'fwa' ],
-        images:
-        [
-            'bonhomme-10-ans-1.ktx',
-            'bonhomme-10-ans-2.ktx',
-            'bonhomme-10-ans-3.ktx',
-        ]
+        title: 'AutoCaption',
+        titleSmall: [ 'Auto', 'Caption' ],
+        url: caseStudy('products/autocaption'),
+        attributes: { role: 'Founder', at: 'Opstin', with: [ 'Next.js', 'Gemini' ] },
+        distinctions: [],
+        images: [ 'autocaption.webp' ]
     },
     {
-        title: 'Madbox',
-        titleSmall: [ 'Madbox' ],
-        url: 'https://madbox.io',
-        attributes:
-        {
-            role: 'WebGL developer',
-            at: 'Hervé Studio',
-            with: 'Lei Xing'
-        },
-        distinctions: [ 'awwwards' ],
-        images:
-        [
-            'madbox-1.ktx',
-            'madbox-2.ktx',
-            'madbox-3.ktx',
-        ]
+        title: 'Brinn',
+        titleSmall: [ 'Brinn' ],
+        url: caseStudy('products/brinn'),
+        attributes: { role: 'Founder', at: 'Opstin', with: [ 'Next.js', 'Gemini' ] },
+        distinctions: [],
+        images: [ 'brinn.webp' ]
     },
     {
-        title: 'Luni',
-        titleSmall: [ 'Luni' ],
-        url: 'https://www.luni.app',
-        attributes:
-        {
-            role: 'WebGL developer',
-            at: 'Hervé Studio',
-            with: 'Loïc Belaidremesal'
-        },
-        distinctions: [ 'awwwards', 'fwa' ],
-        images:
-        [
-            'luni-1.ktx',
-            'luni-2.ktx',
-            'luni-3.ktx',
-            'luni-4.ktx',
-        ]
+        title: 'QanoonMate',
+        titleSmall: [ 'Qanoon', 'Mate' ],
+        url: caseStudy('products/qanoonmate'),
+        attributes: { role: 'Product lead', at: 'Opstin', with: [ 'Next.js', 'LangChain' ] },
+        distinctions: [],
+        images: [ 'qanoonmate.webp' ]
     },
     {
-        title: 'Scout',
-        titleSmall: [ 'Scout' ],
-        url: 'https://scout-omega.vercel.app',
-        attributes:
-        {
-            role: 'WebGL developer',
-            at: 'Hervé Studio'
-        },
-        distinctions: [  ],
-        images:
-        [
-            'scout-1.ktx',
-            'scout-2.ktx',
-            'scout-3.ktx',
-        ]
+        title: 'TrainityHub',
+        titleSmall: [ 'Trainity', 'Hub' ],
+        url: caseStudy('products/trainityhub'),
+        attributes: { with: [ 'Next.js', 'Node.js' ] },
+        distinctions: [],
+        images: [ 'trainityhub.webp' ]
     },
     {
-        title: 'Prior Holdings',
-        titleSmall: [ 'Prio', 'Holdings' ],
-        url: 'https://prior.co.jp/discover/en',
-        attributes:
-        {
-            role: [ 'Front developer', 'WebGL developer' ],
-            at: 'Immersive Garden'
-        },
-        distinctions: [ 'awwwards', 'cssda', 'fwa' ],
-        images:
-        [
-            'prior-1.ktx',
-            'prior-2.ktx',
-            'prior-3.ktx',
-        ]
+        title: 'DoctorGuide',
+        titleSmall: [ 'Doctor', 'Guide' ],
+        url: caseStudy('work/doctorguide'),
+        attributes: { role: [ 'Frontend', 'developer' ], with: [ 'React', 'Next.js' ] },
+        distinctions: [],
+        images: [ 'doctorguide.webp' ]
     },
     {
-        title: 'Orano',
-        titleSmall:  'Orano',
-        url: 'https://www.orano.group/experience/innovation/en',
-        attributes:
-        {
-            role: [ 'Front developer', 'WebGL developer' ],
-            at: 'Immersive Garden'
-        },
-        distinctions: [ 'awwwards', 'cssda', 'fwa' ],
-        images:
-        [
-            'orano-1.ktx',
-            'orano-2.ktx',
-            'orano-3.ktx',
-        ]
+        title: 'Evaluate',
+        titleSmall: [ 'Evaluate' ],
+        url: caseStudy('work/evaluate'),
+        attributes: { role: [ 'Led core', 'features' ], with: [ 'Next.js', 'React Native' ] },
+        distinctions: [],
+        images: [ 'evaluate.webp' ]
     },
     {
-        title: 'Citrix / Redbull',
-        titleSmall: ['Citrix', 'Redbull'],
-        url: 'https://thenewmobileworkforce.imm-g-prod.com',
-        attributes:
-        {
-            role: [ 'WebGL developer' ],
-            at: 'Immersive Garden',
-            with: [ 'Damien Doussaud', 'Quentin Leclercq' ]
-        },
-        distinctions: [ 'awwwards', 'cssda', 'fwa' ],
-        images:
-        [
-            'citrix-redbull-1.ktx',
-            'citrix-redbull-2.ktx',
-            'citrix-redbull-3.ktx',
-        ]
-    }
+        title: 'Kaffy',
+        titleSmall: [ 'Kaffy' ],
+        url: caseStudy('work/kaffy'),
+        attributes: { role: [ 'Redesign', 'and rebuild' ], with: [ 'Next.js', 'Node.js' ] },
+        distinctions: [],
+        images: [ 'kaffy.webp' ]
+    },
+    {
+        title: 'NIMUN',
+        titleSmall: [ 'NIMUN' ],
+        url: caseStudy('work/nimun'),
+        attributes: { role: [ 'Director of', 'web and IT' ], with: 'Next.js' },
+        distinctions: [],
+        images: [ 'nimun.webp' ]
+    },
+    {
+        title: 'TEDxNUST',
+        titleSmall: [ 'TEDx', 'NUST' ],
+        url: caseStudy('work/tedxnust'),
+        attributes: { role: [ 'Director of', 'web and IT' ], with: 'Next.js' },
+        distinctions: [],
+        images: [ 'tedxnust.webp' ]
+    },
+    {
+        title: 'Oteogo',
+        titleSmall: [ 'Oteogo' ],
+        url: caseStudy('work/oteogo'),
+        attributes: { role: [ 'Webflow', 'developer' ], with: 'Webflow' },
+        distinctions: [],
+        images: [ 'oteogo.webp' ]
+    },
 ]

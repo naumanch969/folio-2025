@@ -1,5 +1,6 @@
 import * as THREE from 'three/webgpu'
 import { InteractivePoints } from '../../InteractivePoints.js'
+import { website } from '../../../data/links.js'
 import { Area } from './Area.js'
 import { Fn, texture, uv, vec2, vec3, vec4 } from 'three/tsl'
 import gsap from 'gsap'
@@ -19,12 +20,12 @@ export class TimeMachineArea extends Area
     {
         this.interactivePoint = this.game.interactivePoints.create(
             this.references.items.get('interactivePoint')[0].position,
-            'Time Machine',
+            'Back to 2D',
             InteractivePoints.ALIGN_RIGHT,
             InteractivePoints.STATE_CONCEALED,
             () =>
             {
-                window.open('https://2019.bruno-simon.com')
+                window.open(website, '_blank')
             },
             () =>
             {

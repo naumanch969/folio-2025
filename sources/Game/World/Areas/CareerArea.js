@@ -4,6 +4,8 @@ import { color, float, Fn, luminance, max, mix, positionGeometry, step, texture,
 import gsap from 'gsap'
 import { clamp } from 'three/src/math/MathUtils.js'
 import { Area } from './Area.js'
+import { labels, roadEnd, roadStart } from '../../../data/career.js'
+import { createLabel } from './careerLabel.js'
 
 export class CareerArea extends Area
 {
@@ -83,7 +85,8 @@ export class CareerArea extends Area
             line.size = parseFloat(line.group.userData.size)
             line.hasEnd = line.group.userData.hasEnd
             line.color = line.group.userData.color
-            line.texture = this.game.resources[`${line.group.userData.texture}Texture`]
+            line.label = createLabel(labels[line.group.userData.texture])
+            line.texture = line.label.texture
 
             line.stone = line.group.children.find(child => child.name.startsWith('stone'))
             line.stone.position.y = 0
@@ -98,6 +101,13 @@ export class CareerArea extends Area
 
             {
                 line.textMesh = line.stone.children.find(child => child.name.startsWith('careerText'))
+
+                // Keep the left and bottom edges in place while the plane takes the size of the label
+                const right = new THREE.Vector3(1, 0, 0).applyQuaternion(line.textMesh.quaternion)
+                const down = new THREE.Vector3(0, 0, 1).applyQuaternion(line.textMesh.quaternion)
+                line.textMesh.position.addScaledVector(right, line.label.width * 0.5 - line.textMesh.scale.x)
+                line.textMesh.position.addScaledVector(down, line.textMesh.scale.z - line.label.height * 0.5)
+                line.textMesh.scale.set(line.label.width * 0.5, 1, line.label.height * 0.5)
 
                 const material = new THREE.MeshLambertNodeMaterial({ transparent: true })
                 
@@ -155,7 +165,7 @@ export class CareerArea extends Area
         this.year.originZ = this.year.group.position.z
         this.year.size = 17
         this.year.offsetTarget = 0
-        this.year.start = 2008
+        this.year.start = Math.floor(roadStart)
         this.year.current = this.year.start
 
         //    Digit indexes
@@ -365,7 +375,7 @@ export class CareerArea extends Area
         const finalPositionZ = this.year.originZ - this.year.offsetTarget
         this.year.group.position.z += (finalPositionZ - this.year.group.position.z) * this.game.ticker.deltaScaled * 10
 
-        const yearCurrent = this.year.start + Math.floor(this.year.offsetTarget)
+        const yearCurrent = Math.floor(roadStart + (roadEnd - roadStart) * this.year.offsetTarget / this.year.size)
 
         if(yearCurrent !== this.year.current)
         {

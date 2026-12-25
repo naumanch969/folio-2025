@@ -13,6 +13,7 @@ import { BehindTheSceneArea } from './BehindTheSceneArea.js'
 import { AchievementsArea } from './AchievementsArea.js'
 import { TimeMachineArea } from './TimeMachineArea.js'
 import { EasterArea } from './EasterArea.js'
+import { personalize } from './portfolioModel.js'
 
 export class Areas
 {
@@ -37,6 +38,7 @@ export class Areas
         ]
 
         const model = [...this.game.resources.areasModel.scene.children]
+        personalize(model)
         
         for(const child of model)
         {

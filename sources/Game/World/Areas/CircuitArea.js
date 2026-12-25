@@ -10,6 +10,7 @@ import { alea } from 'seedrandom'
 import { InputFlag } from '../../InputFlag.js'
 import { Area } from './Area.js'
 import { timeToRaceString, timeToReadableString } from '../../utilities/time.js'
+import { addLap, getScores } from './localLaps.js'
 
 export class CircuitArea extends Area
 {
@@ -1497,6 +1498,11 @@ export class CircuitArea extends Area
             this.leaderboard.update(this.game.server.initData.circuitLeaderboard)
             this.menu.updateLeaderboard(this.game.server.initData.circuitLeaderboard)
         }
+        else
+        {
+            this.resetTime.activate(0)
+            this.leaderboard.update(getScores())
+        }
     }
 
     setAchievement()
@@ -1584,9 +1590,12 @@ export class CircuitArea extends Area
                 if(!forced)
                     this.podium.show()
 
-                // Achievement
+                // Lap and achievement
                 if(!forced)
                 {
+                    addLap(Math.round(this.timer.elapsedTime * 1000))
+                    this.leaderboard.update(getScores())
+
                     this.game.achievements.setProgress('circuitFinish', 1)
 
                     if(this.timer.elapsedTime < 30)
